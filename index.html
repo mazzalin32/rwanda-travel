@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rwanda Travel — Discover the Land of a Thousand Hills</title>
+  <meta name="description" content="Premium Rwanda travel experiences. Book gorilla trekking, safari adventures, cultural tours, and luxury lodges in the heart of Africa.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="loader-screen" id="loader"><div class="loader-spinner"></div></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose"><i class="fa-solid fa-xmark"></i></button>
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#destinations" onclick="closeMobile()">Destinations</a>
+  <a href="#experiences" onclick="closeMobile()">Experiences</a>
+  <a href="#lakes" onclick="closeMobile()">Lakes</a>
+  <a href="#museums" onclick="closeMobile()">Museums</a>
+  <a href="#gallery" onclick="closeMobile()">Gallery</a>
+  <a href="#booking" onclick="closeMobile()">Book Now</a>
+</div>
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo"><i class="fa-solid fa-leaf" style="color:var(--clr-primary);font-size:1.3rem"></i><span class="nav-logo-text">Rwanda<span class="nav-logo-accent">Travel</span></span></a>
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#lakes">Lakes</a></li>
+      <li><a href="#museums">Culture</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+      <a href="#booking" class="btn-primary nav-book-desktop">Book Now</a>
+      <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-bg"><img src="images/Gorilla-Trekking.png" alt="Mountain Gorilla Rwanda" id="heroBgImg"><div class="hero-overlay"></div></div>
+  <div class="hero-content">
+    <div class="hero-badge reveal">✦ The Heart of Africa</div>
+    <h1 class="hero-title reveal">VISIT<br><span>RWANDA</span></h1>
+    <p class="hero-subtitle reveal">Track mountain gorillas through misty volcanoes, cruise pristine lakes, and immerse yourself in a vibrant, unbroken culture. Your luxury expedition awaits.</p>
+    <div class="hero-buttons reveal">
+      <a href="#booking" class="btn-primary" style="font-size:1.1rem;padding:16px 36px">Plan Your Trip <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="#gallery" class="btn-white">Visual Gallery</a>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+</header>
+
+<section class="stats-bar">
+  <div class="stats-grid">
+    <div class="stat-item reveal"><h3><span class="counter" data-target="1000">0</span>+</h3><p>Rolling Hills</p></div>
+    <div class="stat-item reveal"><h3><span class="counter" data-target="4">0</span></h3><p>National Parks</p></div>
+    <div class="stat-item reveal"><h3><span class="counter" data-target="1063">0</span></h3><p>Mountain Gorillas</p></div>
+    <div class="stat-item reveal"><h3><span class="counter" data-target="700">0</span>+</h3><p>Bird Species</p></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div style="max-width:1280px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center" class="about-grid-resp">
+    <div class="reveal" style="position:relative">
+      <div style="border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow-lg)">
+        <img src="images/natural-beauty.jpg" alt="Gorilla Trekking Rwanda" style="width:100%;height:100%;object-fit:cover">
+      </div>
+      <div style="position:absolute;bottom:-24px;right:-24px;width:55%;aspect-ratio:4/3;border-radius:var(--radius-lg);overflow:hidden;border:6px solid var(--clr-bg);box-shadow:var(--shadow-lg)">
+        <img src="images/lake-kivu.png" alt="Lake Kivu" style="width:100%;height:100%;object-fit:cover">
+      </div>
+    </div>
+    <div class="reveal-left">
+      <span class="section-label">Land of a Thousand Hills</span>
+      <h2 class="section-title" style="text-align:left">Discover the<br><span style="color:var(--clr-primary)">Great Rift Valley</span></h2>
+      <p class="section-desc" style="text-align:left;margin-bottom:32px">Rwanda is renowned for its incredible biodiversity, volcanoes, and highland rainforests. Whether you seek epic scenery, trekking alongside rare mountain gorillas, or boating across magnificent Lake Kivu, Rwanda offers an unparalleled connection with nature.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:24px;border-top:1px solid var(--clr-border)">
+        <div><h3 style="font-family:var(--font-display);font-size:2.2rem;font-weight:800;color:var(--clr-primary)">13</h3><p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--clr-text-muted);font-weight:600">Primate Species</p></div>
+        <div><h3 style="font-family:var(--font-display);font-size:2.2rem;font-weight:800;color:var(--clr-primary)">5★</h3><p style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--clr-text-muted);font-weight:600">Safety Rated</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="destinations">
+  <div class="section-header reveal"><span class="section-label">Explore Rwanda</span><h2 class="section-title">National Parks & Wildlife Reserves</h2><p class="section-desc">Four extraordinary national parks offering gorilla trekking, Big Five safaris, canopy walks, and untouched rainforests.</p></div>
+  <div class="destinations-grid">
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/volcanoes-national-park.jpg" alt="Volcanoes National Park"></div><div class="dest-card-badge">Most Popular</div><div class="dest-card-body"><h3>Volcanoes National Park</h3><p>Home to endangered mountain gorillas in the misty Virunga mountains. Trek through bamboo forests for life-changing wildlife encounters with expert park rangers.</p><div class="dest-card-tags"><span class="dest-tag">Gorilla Trekking</span><span class="dest-tag">Golden Monkeys</span><span class="dest-tag">Volcano Hiking</span><span class="dest-tag">Dian Fossey Trail</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/nyungwe-park.png" alt="Nyungwe Forest"></div><div class="dest-card-badge">Ancient Forest</div><div class="dest-card-body"><h3>Nyungwe Forest National Park</h3><p>One of Africa's oldest montane rainforests with 13 primate species. Walk the thrilling canopy bridge suspended 50m above the forest floor and track wild chimpanzees.</p><div class="dest-card-tags"><span class="dest-tag">Canopy Walk</span><span class="dest-tag">Chimpanzee Tracking</span><span class="dest-tag">Birdwatching</span><span class="dest-tag">Waterfall Hikes</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/Akagera2.jpg" alt="Akagera National Park"></div><div class="dest-card-badge">Big Five</div><div class="dest-card-body"><h3>Akagera National Park</h3><p>Rwanda's only savannah park — spot lions, elephants, rhinos, leopards, and buffalo. Enjoy boat safaris on Lake Ihema and see over 500 bird species.</p><div class="dest-card-tags"><span class="dest-tag">Game Drives</span><span class="dest-tag">Boat Safari</span><span class="dest-tag">Big Five</span><span class="dest-tag">Night Drives</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/gishwati-mukur.jpg" alt="Gishwati-Mukura"></div><div class="dest-card-badge">Newest Park</div><div class="dest-card-body"><h3>Gishwati-Mukura National Park</h3><p>Rwanda's newest national park (est. 2015) — two separate forests home to chimpanzees, golden monkeys, L'Hoest's monkeys, and 232 bird species.</p><div class="dest-card-tags"><span class="dest-tag">Chimpanzees</span><span class="dest-tag">Golden Monkeys</span><span class="dest-tag">Community Tours</span><span class="dest-tag">Birding</span></div></div></div>
+  </div>
+</section>
+
+<section class="section" id="lakes">
+  <div class="section-header reveal"><span class="section-label">Water Paradise</span><h2 class="section-title">Stunning Lakes of Rwanda</h2><p class="section-desc">From the vast shores of Lake Kivu to hidden gems, Rwanda's lakes offer water sports, boat cruises, and breathtaking scenery.</p></div>
+  <div class="destinations-grid">
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/lake-kivu.png" alt="Lake Kivu"></div><div class="dest-card-badge">Largest Lake</div><div class="dest-card-body"><h3>Lake Kivu</h3><p>Rwanda's crown jewel — kayak crystal waters, relax on sandy beaches in Rubavu and Karongi, or cycle the legendary Congo Nile Trail along its shores.</p><div class="dest-card-tags"><span class="dest-tag">Kayaking</span><span class="dest-tag">Beaches</span><span class="dest-tag">Congo Nile Trail</span><span class="dest-tag">Island Tours</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/burera-ruhondo.png" alt="Twin Lakes"></div><div class="dest-card-body"><h3>Twin Lakes — Burera & Ruhondo</h3><p>Deep blue waters set among dramatic volcanic hills near Volcanoes NP. Perfect for photography, canoeing, fishing, and tranquil escapes from the world.</p><div class="dest-card-tags"><span class="dest-tag">Photography</span><span class="dest-tag">Canoeing</span><span class="dest-tag">Fishing</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/muhazi.jpg" alt="Lake Muhazi"></div><div class="dest-card-body"><h3>Lake Muhazi</h3><p>A serene lake east of Kigali, ideal for peaceful day trips. Enjoy fresh fish caught by local fishermen and spectacular sunsets over calm waters.</p><div class="dest-card-tags"><span class="dest-tag">Day Trips</span><span class="dest-tag">Sunsets</span><span class="dest-tag">Local Cuisine</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/ihema.jpg" alt="Lake Ihema"></div><div class="dest-card-body"><h3>Lake Ihema</h3><p>Inside Akagera National Park — spot hippos, crocodiles, and hundreds of bird species on guided boat cruises through one of Africa's most scenic waterways.</p><div class="dest-card-tags"><span class="dest-tag">Boat Cruises</span><span class="dest-tag">Hippos</span><span class="dest-tag">Birdwatching</span></div></div></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="museums">
+  <div class="section-header reveal"><span class="section-label">Heritage & History</span><h2 class="section-title">Museums & Cultural Sites</h2><p class="section-desc">Journey through Rwanda's rich history, royal traditions, thriving art scene, and powerful memorials.</p></div>
+  <div class="destinations-grid">
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/kigali-memorial.png" alt="Kigali Genocide Memorial"></div><div class="dest-card-body"><h3>Kigali Genocide Memorial</h3><p>A profound memorial commemorating the 1994 genocide. A deeply moving experience honouring the memory of over 250,000 victims buried at this site.</p><div class="dest-card-tags"><span class="dest-tag">Memorial</span><span class="dest-tag">History</span><span class="dest-tag">Education</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/Kings-Palace-Nyanza.jpg" alt="King's Palace Museum"></div><div class="dest-card-body"><h3>King's Palace Museum — Nyanza</h3><p>A reconstructed 19th-century royal palace showcasing Rwanda's monarchical heritage. See the majestic Inyambo long-horned cows and learn ancient royal traditions.</p><div class="dest-card-tags"><span class="dest-tag">Royal History</span><span class="dest-tag">Inyambo Cows</span><span class="dest-tag">Architecture</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/ethnographic-museum.jpg" alt="Ethnographic Museum"></div><div class="dest-card-body"><h3>Ethnographic Museum — Huye</h3><p>The finest ethnographic collection in East Africa. Pre-colonial crafts, royal regalia, hunting tools, and traditional Rwandan artistry spanning centuries.</p><div class="dest-card-tags"><span class="dest-tag">Ethnography</span><span class="dest-tag">Artifacts</span><span class="dest-tag">Culture</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/art-museum.jpg" alt="Rwanda Art Museum"></div><div class="dest-card-body"><h3>Rwanda Art Museum</h3><p>Showcasing "Art for Peace" — over 120 artworks celebrating healing, reconciliation, and unity from African artists across the continent.</p><div class="dest-card-tags"><span class="dest-tag">Contemporary Art</span><span class="dest-tag">Peace</span><span class="dest-tag">Exhibitions</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/kandt-museum.jpg" alt="Kandt House Museum"></div><div class="dest-card-body"><h3>Kandt House Museum</h3><p>Explore Rwanda's colonial history and natural heritage in the former home of Kigali's founder, Richard Kandt. Features geology, taxidermy, and early explorations.</p><div class="dest-card-tags"><span class="dest-tag">Colonial History</span><span class="dest-tag">Natural History</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/museum-of-environment.jpg" alt="Museum of Environment"></div><div class="dest-card-body"><h3>Museum of Environment — Karongi</h3><p>Near Lake Kivu, focusing on Rwanda's biodiversity, climate change impacts, conservation efforts, and sustainable development.</p><div class="dest-card-tags"><span class="dest-tag">Environment</span><span class="dest-tag">Conservation</span><span class="dest-tag">Biodiversity</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/presidential-palace-museum.jpg" alt="Presidential Palace Museum"></div><div class="dest-card-body"><h3>Presidential Palace Museum</h3><p>The former home of Rwandan presidents, preserved as a museum. See the debris of the presidential jet and learn about pivotal moments in modern history.</p><div class="dest-card-tags"><span class="dest-tag">Modern History</span><span class="dest-tag">Presidential</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/Rwesero-Art-museum.jpg" alt="Rwesero Arts Museum"></div><div class="dest-card-body"><h3>Rwesero Arts Museum — Nyanza</h3><p>Rwanda's National Art Gallery in a former royal residence, displaying contemporary Rwandan art, sculpture, and cultural installations.</p><div class="dest-card-tags"><span class="dest-tag">National Gallery</span><span class="dest-tag">Sculpture</span><span class="dest-tag">Contemporary</span></div></div></div>
+  </div>
+</section>
+
+<section class="section" id="attractions">
+  <div class="section-header reveal"><span class="section-label">Hidden Gems</span><h2 class="section-title">More Experiences Across Rwanda</h2><p class="section-desc">From ancient caves to crane sanctuaries, tea plantations to adrenaline adventures.</p></div>
+  <div class="destinations-grid">
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/Musanze-Caves.jpg" alt="Musanze Caves"></div><div class="dest-card-body"><h3>Musanze Caves</h3><p>A 2km-long cave system formed by ancient volcanic lava flows near Volcanoes NP. A thrilling underground adventure with dramatic rock formations.</p><div class="dest-card-tags"><span class="dest-tag">Caving</span><span class="dest-tag">Adventure</span><span class="dest-tag">Volcanic</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/congo-nile-trail.jpg" alt="Congo Nile Trail"></div><div class="dest-card-body"><h3>Congo Nile Trail</h3><p>A 227km trail along Lake Kivu connecting Rubavu to Rusizi. Hike or cycle through stunning hills, fishing villages, and hot springs.</p><div class="dest-card-tags"><span class="dest-tag">Hiking</span><span class="dest-tag">Cycling</span><span class="dest-tag">Multi-Day</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/Umusambi-Village.jpg" alt="Umusambi Village"></div><div class="dest-card-body"><h3>Umusambi Village</h3><p>A restored wetland sanctuary for endangered Grey Crowned Cranes. Walking trails, educational programs, and views of Rwanda's national bird.</p><div class="dest-card-tags"><span class="dest-tag">Conservation</span><span class="dest-tag">Cranes</span><span class="dest-tag">Nature Walk</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/inema-arts-center.jpg" alt="Inema Arts Center"></div><div class="dest-card-body"><h3>Inema Arts Center — Kigali</h3><p>Kigali's creative heartbeat — a vibrant gallery and studio showcasing contemporary African art, live painting, yoga, and cultural workshops.</p><div class="dest-card-tags"><span class="dest-tag">Art</span><span class="dest-tag">Workshops</span><span class="dest-tag">Kigali</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/tea-coffe-plantation.jpg" alt="Tea Plantations"></div><div class="dest-card-body"><h3>Tea & Coffee Plantations</h3><p>Tour lush highland tea estates and world-renowned coffee farms. Learn bean-to-cup processes and taste some of Africa's finest single-origin brews.</p><div class="dest-card-tags"><span class="dest-tag">Coffee</span><span class="dest-tag">Tea</span><span class="dest-tag">Agritourism</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/fazenda-sengha.jpg" alt="Fazenda Sengha"></div><div class="dest-card-body"><h3>Fazenda Sengha</h3><p>Outdoor adventure centre on Kigali's outskirts. Horseback riding, ziplining, archery, paintball, and farm-to-table dining in beautiful countryside.</p><div class="dest-card-tags"><span class="dest-tag">Zipline</span><span class="dest-tag">Horseback</span><span class="dest-tag">Family Fun</span></div></div></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="experiences">
+  <div class="section-header reveal"><span class="section-label">Unforgettable Journeys</span><h2 class="section-title">Signature Expedition Packages</h2><p class="section-desc">Hand-crafted itineraries with exclusive access to wildlife tracking, luxury eco-lodges, and natural wonders.</p></div>
+  <div class="tours-grid">
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/volcanoes-national-park.jpg" alt="Gorilla Trek"><div class="tour-duration">3 Days</div></div><div class="tour-card-body"><h3>Volcanoes Gorilla Trek</h3><p>Venture into misty Virunga mountains for an intimate encounter with endangered mountain gorillas guided by expert rangers.</p><div class="tour-card-footer"><div class="tour-price">$1,850 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/nyungwe-park.png" alt="Nyungwe"><div class="tour-duration">5 Days</div></div><div class="tour-card-body"><h3>Nyungwe Rainforest Explorer</h3><p>Walk the canopy bridge, track wild chimpanzees, discover waterfalls, and explore one of Africa's oldest forests.</p><div class="tour-card-footer"><div class="tour-price">$1,200 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/Akagera2.jpg" alt="Akagera Safari"><div class="tour-duration">7 Days</div></div><div class="tour-card-body"><h3>Akagera Big Five Safari</h3><p>Explore sprawling savannahs and wetlands. Spot lions, elephants, rhinos, and hippos on guided game drives and boat safaris.</p><div class="tour-card-footer"><div class="tour-price">$2,400 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/lake-kivu.png" alt="Lake Kivu"><div class="tour-duration">4 Days</div></div><div class="tour-card-body"><h3>Lake Kivu & Congo Nile Trail</h3><p>Relax on pristine beaches, kayak crystal waters, and cycle through scenic hills along the legendary Congo Nile Trail.</p><div class="tour-card-footer"><div class="tour-price">$980 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/Kings-Palace-Nyanza.jpg" alt="Cultural Tour"><div class="tour-duration">6 Days</div></div><div class="tour-card-body"><h3>Rwanda Cultural Immersion</h3><p>Visit the King's Palace, Intore dances, genocide memorials, craft villages, and experience authentic Rwandan hospitality.</p><div class="tour-card-footer"><div class="tour-price">$1,500 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+    <div class="tour-card reveal"><div class="tour-card-img"><img src="images/adventures.jpg" alt="Grand Tour"><div class="tour-duration">14 Days</div></div><div class="tour-card-body"><h3>Ultimate Rwanda Grand Tour</h3><p>The complete Rwanda experience — gorilla trekking, Big Five safari, canopy walk, Lake Kivu, museums, and cultural immersion in one epic journey.</p><div class="tour-card-footer"><div class="tour-price">$5,900 <small>/ person</small></div><a href="#booking" class="tour-link">Book Now →</a></div></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-header reveal"><span class="section-label">Why Rwanda Travel</span><h2 class="section-title">Responsible Tourism & Excellence</h2></div>
+  <div style="max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px" class="features-grid-resp">
+    <div class="dest-card reveal" style="border:none;text-align:center;padding:40px 28px"><div style="width:64px;height:64px;border-radius:16px;background:var(--clr-bg-alt);border:1px solid var(--clr-border);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.5rem;color:var(--clr-primary)"><i class="fa-solid fa-compass"></i></div><h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:10px">Master Local Guides</h3><p style="font-size:0.85rem;color:var(--clr-text-muted);line-height:1.6">Seasoned experts born with innate knowledge and deep respect for Rwanda's wilderness and history.</p></div>
+    <div class="dest-card reveal" style="border:none;text-align:center;padding:40px 28px"><div style="width:64px;height:64px;border-radius:16px;background:var(--clr-bg-alt);border:1px solid var(--clr-border);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.5rem;color:var(--clr-primary)"><i class="fa-solid fa-shield-cat"></i></div><h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:10px">Conservation First</h3><p style="font-size:0.85rem;color:var(--clr-text-muted);line-height:1.6">Your permits directly fund park conservation efforts and community upliftment programs across Rwanda.</p></div>
+    <div class="dest-card reveal" style="border:none;text-align:center;padding:40px 28px"><div style="width:64px;height:64px;border-radius:16px;background:var(--clr-bg-alt);border:1px solid var(--clr-border);display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:1.5rem;color:var(--clr-primary)"><i class="fa-solid fa-star"></i></div><h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;margin-bottom:10px">Five-Star Luxury</h3><p style="font-size:0.85rem;color:var(--clr-text-muted);line-height:1.6">From customized 4x4 cruisers to world-class eco-lodges nested deep in the forests — uncompromised luxury.</p></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="gallery">
+  <div class="section-header reveal"><span class="section-label">Immersive Gallery</span><h2 class="section-title">Through Our Lens</h2><p class="section-desc">Glimpses of the unforgettable beauty across all provinces.</p></div>
+  <div class="gallery-filters reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="culture">Culture</button>
+    <button class="filter-btn" data-filter="lakes">Lakes</button>
+    <button class="filter-btn" data-filter="city">City</button>
+  </div>
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/Gorilla-Trekking.png" alt="Mountain Gorilla"><div class="gallery-item-overlay"><span>Mountain Gorilla — Volcanoes NP</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/nyungwe1.jpg" alt="Nyungwe Canopy"><div class="gallery-item-overlay"><span>Nyungwe Forest Canopy</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/Akagera2.jpg" alt="Elephants"><div class="gallery-item-overlay"><span>Elephants — Akagera NP</span></div></div>
+    <div class="gallery-item reveal" data-cat="city"><img src="images/kigali-memorial.png" alt="Kigali"><div class="gallery-item-overlay"><span>Vibrant Kigali</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/tea-coffe-plantation.jpg" alt="Tea"><div class="gallery-item-overlay"><span>Highland Tea Estates</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/adventures.jpg" alt="Zebras"><div class="gallery-item-overlay"><span>Zebras — Akagera Savannah</span></div></div>
+    <div class="gallery-item reveal" data-cat="lakes"><img src="images/lake-kivu.png" alt="Lake Kivu"><div class="gallery-item-overlay"><span>Lake Kivu Shores</span></div></div>
+    <div class="gallery-item reveal" data-cat="culture"><img src="images/rich-culture.png" alt="Heritage"><div class="gallery-item-overlay"><span>Rwandan Cultural Heritage</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/natural-beauty.jpg" alt="Rift Valley"><div class="gallery-item-overlay"><span>The Great Rift Valley</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/Akagera2.jpg" alt="Lion"><div class="gallery-item-overlay"><span>Lion — Akagera NP</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/muhazi.jpg" alt="Sunset Hills"><div class="gallery-item-overlay"><span>Sunset Over the Hills</span></div></div>
+    <div class="gallery-item reveal" data-cat="lakes"><img src="images/burera-ruhondo.png" alt="Twin Lakes"><div class="gallery-item-overlay"><span>Twin Lakes — Burera & Ruhondo</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/Musanze-Caves.jpg" alt="Mountains"><div class="gallery-item-overlay"><span>Virunga Volcanic Mountains</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/adventures.jpg" alt="Safari"><div class="gallery-item-overlay"><span>Safari Game Drive</span></div></div>
+    <div class="gallery-item reveal" data-cat="culture"><img src="images/art-museum.jpg" alt="Art"><div class="gallery-item-overlay"><span>Traditional Rwandan Art</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/volcanoes2.jpg" alt="Hills"><div class="gallery-item-overlay"><span>A Thousand Hills</span></div></div>
+    <div class="gallery-item reveal" data-cat="city"><img src="images/kigali-marriot-hotel.jpg" alt="Modern"><div class="gallery-item-overlay"><span>Modern Rwanda</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/Volcanoe.jpg" alt="Silverback"><div class="gallery-item-overlay"><span>Silverback Gorilla</span></div></div>
+    <div class="gallery-item reveal" data-cat="lakes"><img src="images/ihema.jpg" alt="Lake"><div class="gallery-item-overlay"><span>Serene Lake Views</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/volcanoes-national-park.jpg" alt="Peaks"><div class="gallery-item-overlay"><span>Volcanic Peaks</span></div></div>
+    <div class="gallery-item reveal" data-cat="culture"><img src="images/Kings-Palace-Nyanza.jpg" alt="Streets"><div class="gallery-item-overlay"><span>Streets of Kigali</span></div></div>
+    <div class="gallery-item reveal" data-cat="nature"><img src="images/tea-coffe-plantation.jpg" alt="Green"><div class="gallery-item-overlay"><span>Rolling Green Highlands</span></div></div>
+    <div class="gallery-item reveal" data-cat="wildlife"><img src="images/Akagera2.jpg" alt="Savannah"><div class="gallery-item-overlay"><span>Savannah Wildlife</span></div></div>
+    <div class="gallery-item reveal" data-cat="culture"><img src="images/rich-culture.png" alt="Life"><div class="gallery-item-overlay"><span>Everyday Rwanda</span></div></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox"><button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button><img src="" alt="" id="lightboxImg"><div class="lightbox-caption" id="lightboxCaption"></div></div>
+
+<section class="section" id="hotels">
+  <div class="section-header reveal"><span class="section-label">Where to Stay</span><h2 class="section-title">Luxury Lodges & Hotels</h2><p class="section-desc">From eco-lodges nestled in rainforests to five-star urban hotels in Kigali.</p></div>
+  <div class="destinations-grid">
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/bisate-lodge.jpg" alt="Bisate Lodge"></div><div class="dest-card-badge">5 Star</div><div class="dest-card-body"><h3>Bisate Lodge — Volcanoes NP</h3><p>Six stunning nest-shaped villas surrounded by a reforested amphitheater with views of Bisoke and Karisimbi volcanoes.</p><div class="dest-card-tags"><span class="dest-tag">Luxury</span><span class="dest-tag">Eco-Lodge</span><span class="dest-tag">$$$</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/kigali-marriot-hotel.jpg" alt="Kigali Hotel"></div><div class="dest-card-badge">City</div><div class="dest-card-body"><h3>Kigali Marriott Hotel</h3><p>Five-star elegance in the heart of Kigali with world-class dining, rooftop pool, and panoramic city views.</p><div class="dest-card-tags"><span class="dest-tag">5-Star</span><span class="dest-tag">City Center</span><span class="dest-tag">Pool</span></div></div></div>
+    <div class="dest-card reveal"><div class="dest-card-img"><img src="images/fazenda-sengha.jpg" alt="Serena Hotel"></div><div class="dest-card-badge">Lakeside</div><div class="dest-card-body"><h3>Lake Kivu Serena Hotel</h3><p>Luxury on the shores of Lake Kivu in Rubavu. Private beach, water sports, spa treatments, and stunning sunset views.</p><div class="dest-card-tags"><span class="dest-tag">Beachfront</span><span class="dest-tag">Spa</span><span class="dest-tag">Lake View</span></div></div></div>
+  </div>
+</section>
+
+<section class="section booking-section" id="booking">
+  <div class="booking-bg"><img src="images/volcanoes2.jpg" alt=""><div class="booking-bg-overlay"></div></div>
+  <div class="booking-container">
+    <div class="section-header reveal" style="color:#fff"><span class="section-label" style="color:var(--clr-primary-light)">Ready for the Wild?</span><h2 class="section-title" style="color:#fff">Book Your Dream Expedition</h2><p style="color:rgba(255,255,255,0.7);font-size:1.05rem">Fill out the form below and our expert concierges will craft your perfect Rwandan adventure.</p></div>
+    <div class="booking-form reveal">
+      <form id="bookingForm" class="form-grid">
+        <div class="form-group"><label class="form-label">Full Name *</label><input type="text" name="name" class="form-input" placeholder="John Doe" required></div>
+        <div class="form-group"><label class="form-label">Email *</label><input type="email" name="email" class="form-input" placeholder="john@example.com" required></div>
+        <div class="form-group"><label class="form-label">Phone</label><input type="tel" name="phone" class="form-input" placeholder="+1 234 567 890"></div>
+        <div class="form-group"><label class="form-label">Trip Type *</label><select name="trip_type" class="form-input" required><option value="">Select expedition...</option><option>Gorilla Trekking</option><option>Big Five Safari</option><option>Nyungwe Rainforest</option><option>Lake Kivu Retreat</option><option>Cultural Immersion</option><option>Grand Tour (All Rwanda)</option><option>Custom Trip</option></select></div>
+        <div class="form-group"><label class="form-label">Arrival Date *</label><input type="date" name="check_in" class="form-input" required></div>
+        <div class="form-group"><label class="form-label">Departure Date *</label><input type="date" name="check_out" class="form-input" required></div>
+        <div class="form-group"><label class="form-label">Guests *</label><input type="number" name="guests" class="form-input" placeholder="2" min="1" max="20" required></div>
+        <div class="form-group full"><label class="form-label">Special Requests or Questions</label><textarea name="special_requests" class="form-input" rows="3" placeholder="Tell us about your dream journey..."></textarea></div>
+        <div class="form-submit full"><button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:16px;font-size:1.05rem">Submit Booking Request <i class="fa-solid fa-paper-plane"></i></button></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="section-header reveal"><span class="section-label">What Travelers Say</span><h2 class="section-title">Voices from the Wild</h2></div>
+  <div class="testimonials-track reveal">
+    <div class="testimonial active"><p class="testimonial-text">"Meeting the mountain gorillas was the single most profound wildlife experience of my life. Rwanda Travel made every detail perfect."</p><div class="testimonial-author"><img src="images/adventures.jpg" alt="" class="testimonial-avatar"><div><div class="testimonial-name">James Mitchell</div><div class="testimonial-role">Wildlife Photographer, UK</div></div></div></div>
+    <div class="testimonial"><p class="testimonial-text">"The Akagera safari exceeded all expectations. Seeing lions, elephants, and rhinos in Rwanda was incredible. The boat cruise at sunset was pure magic."</p><div class="testimonial-author"><img src="images/rich-culture.png" alt="" class="testimonial-avatar"><div><div class="testimonial-name">Sarah Chen</div><div class="testimonial-role">Travel Blogger, Singapore</div></div></div></div>
+    <div class="testimonial"><p class="testimonial-text">"Rwanda surprised us in every way. The culture, the cleanliness, the kindness. The Nyungwe canopy walk was breathtaking. Already planning our return!"</p><div class="testimonial-author"><img src="images/natural-beauty.jpg" alt="" class="testimonial-avatar"><div><div class="testimonial-name">David & Emily Laurent</div><div class="testimonial-role">Honeymooners, France</div></div></div></div>
+  </div>
+  <div class="testimonial-dots" id="testimonialDots"><span class="testimonial-dot active" data-idx="0"></span><span class="testimonial-dot" data-idx="1"></span><span class="testimonial-dot" data-idx="2"></span></div>
+</section>
+
+<section class="section" id="contact">
+  <div style="max-width:700px;margin:auto;text-align:center">
+    <div class="section-header reveal"><span class="section-label">Get in Touch</span><h2 class="section-title">Have Questions?</h2><p class="section-desc">Our expert concierges are ready to help you plan the perfect Rwandan adventure.</p></div>
+    <form id="inquiryForm" class="reveal" style="text-align:left;display:grid;gap:16px">
+      <div class="form-group"><label class="form-label" style="color:var(--clr-text-muted)">Your Name *</label><input type="text" name="name" class="form-input" style="background:var(--clr-bg-alt);color:var(--clr-text);border-color:var(--clr-border)" placeholder="Jane Smith" required></div>
+      <div class="form-group"><label class="form-label" style="color:var(--clr-text-muted)">Email *</label><input type="email" name="email" class="form-input" style="background:var(--clr-bg-alt);color:var(--clr-text);border-color:var(--clr-border)" placeholder="jane@example.com" required></div>
+      <div class="form-group"><label class="form-label" style="color:var(--clr-text-muted)">Message *</label><textarea name="message" class="form-input" style="background:var(--clr-bg-alt);color:var(--clr-text);border-color:var(--clr-border)" rows="5" placeholder="Tell us how we can help..." required></textarea></div>
+      <button type="submit" class="btn-primary" style="justify-content:center;padding:14px">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+    <p style="margin-top:20px;font-size:0.9rem;color:var(--clr-text-muted)">Or email us at <a href="mailto:concierge@rwandatravel.com" style="color:var(--clr-primary);font-weight:600">concierge@rwandatravel.com</a></p>
+  </div>
+</section>
+
+<section class="section section-alt newsletter">
+  <div class="reveal">
+    <span class="section-label">Stay Connected</span>
+    <h2 class="section-title" style="margin-bottom:8px">Get Rwanda Travel Updates</h2>
+    <p class="section-desc" style="max-width:500px;margin:0 auto 24px">Subscribe for exclusive deals, new tours, and inspiring stories from the Land of a Thousand Hills.</p>
+    <form id="newsletterForm" class="newsletter-form">
+      <input type="email" name="email" class="newsletter-input" placeholder="Enter your email address" required>
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo" style="margin-bottom:8px"><i class="fa-solid fa-leaf" style="color:var(--clr-primary-light);font-size:1.3rem"></i><span class="nav-logo-text" style="color:#fff">Rwanda<span class="nav-logo-accent" style="color:var(--clr-primary-light)">Travel</span></span></a>
+      <p>Crafting unforgettable luxury expeditions in Rwanda. Specializing in private gorilla trekking, Big Five safaris, and cultural immersion in the Land of a Thousand Hills.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-x-twitter"></i></a><a href="#"><i class="fa-brands fa-youtube"></i></a><a href="#"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><ul><li><a href="#destinations">National Parks</a></li><li><a href="#lakes">Lakes</a></li><li><a href="#museums">Museums</a></li><li><a href="#experiences">Tour Packages</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#hotels">Hotels</a></li></ul></div>
+    <div class="footer-col"><h4>Experiences</h4><ul><li><a href="#booking">Gorilla Trekking</a></li><li><a href="#booking">Big Five Safari</a></li><li><a href="#booking">Canopy Walk</a></li><li><a href="#booking">Cultural Tours</a></li><li><a href="#booking">Lake Kivu Retreat</a></li><li><a href="#booking">Helicopter Tours</a></li></ul></div>
+    <div class="footer-col"><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#contact">Contact</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Tourism Safety</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 Rwanda Travel Expeditions. All Rights Reserved.</p><p>Made with ❤️ for the Wild</p></div>
+</footer>
+
+<button class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
